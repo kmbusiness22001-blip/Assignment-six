@@ -1,0 +1,142 @@
+@media (max-width: 1024px) {
+
+    .hero-parent {
+        flex-direction: column;
+        height: auto !important;
+        padding: 50px 0;
+    }
+
+    .hero-left,
+    .hero-right,
+    .left-content,
+    .right-content,
+    .left-parent,
+    .community {
+        width: 100%;
+    }
+
+    .hero-left,
+    .right-border p {
+        text-align: center;
+    }
+
+    .hero-right {
+        margin-top: 20px;
+    }
+
+    .touch-parent {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .mid-footer {
+        flex-direction: column;
+    }
+
+    .mid-footer-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .inner {
+        min-height: 100%;
+        gap: 10px;
+    }
+
+    .nav-btn {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        border-top: 1px solid #99A1AF;
+    }
+
+    .nav-btn i {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width:991px) {
+
+    .head-btn {
+        width: 100%;
+    }
+
+    .footer-content {
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .left-footer-content,
+    #footer .left-info {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .inner-two {
+        min-height: 100%;
+    }
+
+    .inner-two img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .nav-btn i span {
+        display: contents;
+    }
+}
+
+
+@media (max-width:639px) {
+
+    .hero-left h1 {
+        font-size: 32px;
+    }
+
+    .hero-left p {
+        font-size: 15px;
+    }
+
+    .button-parent {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .nav-btn i span {
+        display: contents;
+    }
+ .btn-one {
+    margin-bottom: 10px;
+ }
+    .btn-one,
+    .btn-two {
+        width: 100%;
+    }
+    
+
+    .mid-footer {
+        flex-direction: column;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+}
